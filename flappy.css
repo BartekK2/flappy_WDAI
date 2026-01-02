@@ -1,0 +1,7 @@
+body{
+    text-align: center;
+}
+
+#flappy{
+    background-image: url("./assets/assets/Flappy_Bird/background-day.png");
+}
